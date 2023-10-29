@@ -71,6 +71,13 @@ heroActions: {
      * @param { CharacterPF2e } actor
      */
     tradeHeroAction,
+    /**
+     * @returns { Promise<RollTable> } the module tries to find in that order:
+     * - a table in your world with the UUID specified in the settings
+     * - a default `Hero Point Deck` table in your world
+     * - the default `Hero Point Deck` from the compendium
+     */
+    getDeckTable,
 }
 ```
 
